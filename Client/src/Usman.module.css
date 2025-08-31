@@ -1,0 +1,219 @@
+.usman-main-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    min-height: 100vh;
+    background-color: lightgoldenrodyellow;
+    height: 100%;
+  }
+  
+  .usman-main-page.dark-mode {
+    background-color: #333;
+    color: #ccc;
+  }
+  
+  .title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+  
+  .title.dark-mode {
+    color: #ccc;
+  }
+  
+  .weatherContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+  
+  .weatherCard {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .weatherCard.dark-mode {
+    background: #555;
+    color: #ddd;
+  }
+  
+  .weatherIconTemp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+  }
+  
+  .weatherIconTemp img {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .temp {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+  }
+  
+  .temp.dark-mode {
+    color: #ccc;
+  }
+  
+  .weatherDetails {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+  }
+  
+  .weatherDetails.dark-mode {
+    color: #ddd;
+  }
+  
+  .weatherDetails div:first-child {
+    text-transform: capitalize;
+    font-weight: 500;
+  }
+  
+  .location {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 18px;
+  }
+  
+  .location.dark-mode {
+    color: #ddd;
+  }
+  
+  .searchSection {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .searchSection input {
+    padding: 10px 14px;
+    font-size: 16px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+  
+  .searchSection input:focus {
+    border-color: #3498db;
+  }
+  
+  .searchButton {
+    padding: 10px 16px;
+    font-size: 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .searchButton:hover {
+    background-color: #2980b9;
+  }
+  
+  .searchButton.dark-mode {
+    background-color: white;
+    color: #333;
+  }
+  
+  /* Top right buttons container */
+  .topRightButtons {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    z-index: 1000;
+  }
+  
+  .backButton {
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    white-space: nowrap;
+  }
+  
+  .backButton:hover {
+    background-color: #2980b9;
+  }
+  
+  .backButton.dark-mode {
+    background-color: white;
+    color: #333;
+  }
+  
+  .dropdownWrapper {
+    position: relative;
+  }
+  
+  .dropdownToggle {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .dropdownToggle.dark-mode {
+    background-color: white;
+    color: #333;
+  }
+  
+  .dropdownMenu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 6px;
+    display: flex;
+    flex-direction: column;
+    background-color:#3498db;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+    z-index: 999;
+  }
+  
+  .dropdownMenu button {
+    padding: 10px;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+  }
+  
+  .dropdownMenu button:hover {
+    background-color: #f0f0f0;
+  }
+  
+ 

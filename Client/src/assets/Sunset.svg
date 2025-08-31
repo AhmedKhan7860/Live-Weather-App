@@ -1,0 +1,14 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 25">
+<g id="Group 15">
+<circle id="Ellipse 1" cx="20" cy="20" r="20" transform="rotate(180 20 20)" fill="url(#paint0_linear_8_72)"/>
+</g>
+<path id="Arrow 1" d="M19.2929 18.3071C19.6834 18.6976 20.3166 18.6976 20.7071 18.3071L27.0711 11.9431C27.4616 11.5526 27.4616 10.9195 27.0711 10.5289C26.6805 10.1384 26.0474 10.1384 25.6569 10.5289L20 16.1858L14.3431 10.5289C13.9526 10.1384 13.3195 10.1384 12.9289 10.5289C12.5384 10.9195 12.5384 11.5526 12.9289 11.9431L19.2929 18.3071ZM19 0L19 17.6H21L21 0L19 0Z" fill="black"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_8_72" x1="6.32" y1="7.12" x2="31.6" y2="35.76" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F0B933"/>
+<stop offset="1" stop-color="#EF6D0F"/>
+</linearGradient>
+</defs>
+</svg>

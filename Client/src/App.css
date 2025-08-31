@@ -1,0 +1,211 @@
+body, #root {
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s linear;
+}
+
+
+.App {
+  text-align: center;
+  padding: 2rem;
+  min-height: 100vh; /* Use min-height to ensure full screen height is used, but can grow if content is longer */
+}
+
+
+/* Header styling for the toggle switch */
+.app-header {
+  position: fixed; /* Changed to fixed to keep it on the top right regardless of scrolling */
+  right: 16px;
+  top: 16px;
+}
+
+
+/* Switch styling */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+
+/* Set a default gradient background for the entire app */
+body, #root {
+  width: 100%; /* Set width to 100% for full responsiveness */
+  height: 100%; /* Set height to adjust dynamically */
+  background: lightgoldenrodyellow;
+}
+
+
+.light-mode {
+  color: black;
+}
+
+
+.dark-mode {
+  background-color: #333; /* This will override the gradient background */
+  color: white;
+}
+
+
+/* Responsive adjustments for smaller screens or halved screen scenarios */
+@media (max-width: 768px) {
+  .app-header {
+    right: 10px;
+    top: 10px;
+  }
+
+
+  .App {
+    padding: 1rem;
+  }
+
+
+  .switch {
+    width: 50px;
+    height: 28px;
+  }
+
+
+  .slider:before {
+    height: 22px;
+    width: 22px;
+  }
+
+
+  input:checked + .slider:before {
+    transform: translateX(24px);
+  }
+}
+
+
+.weather-container {
+  display: flex;
+  flex-direction: row;  
+  flex-wrap: wrap;  
+  gap: 15px;
+}
+
+
+.weather-card {
+  border-radius: 8px;  
+  padding: 5px;  
+  width: 150px;  
+  text-align: left;
+  justify-content: space-between;
+  margin-left: 30px;
+}
+
+
+
+
+.current-weather {
+  display: flex;  
+  padding: 20px;  
+  margin-bottom: 40px;
+}
+
+
+
+
+.weather-image {
+  width: 150px;  
+  height: 150px;  
+  object-fit: cover;  
+}
+
+
+
+
+.weather-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;  
+}
+
+
+
+
+.weather-info p {
+  margin: 5px 0;  
+}
+
+
+.hourly-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 5px; 
+  align-items: center; 
+}
+
+.hourly-card {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  padding: 10px;
+  min-width: 150px;
+
+}
+
+.hourly-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.nav{
+  display: flex;
+  flex-direction: column;
+  margin-left: 40px;
+}
+.buttons{
+  margin: 15px;
+}
+
+.hoodieAlter{
+  margin-left: 100px;
+}
+
+
